@@ -32,11 +32,11 @@ return [
         ],
         [
             'en' => ['title' => 'Campaign scheduling', 'desc' => 'Reveal the sticky bar only during a start/end promotional window on WooCommerce > Cartdock.'],
-            'pl' => ['title' => 'Harmonogram kampanii', 'desc' => 'Pokaż pasek tylko w oknie start/koniec promocji na WooCommerce > Cartdock.'],
+            'pl' => ['title' => 'Harmonogram kampanii', 'desc' => 'Pokazuj pasek tylko w czasie promocji, od daty startu do daty końca, w WooCommerce > Cartdock.'],
         ],
         [
             'en' => ['title' => 'Conversion analytics', 'desc' => 'Track bar views, button taps and add-to-cart counts per product on WooCommerce > Cartdock Analytics.'],
-            'pl' => ['title' => 'Analityka konwersji', 'desc' => 'Zliczaj wyświetlenia paska, kliknięcia przycisku i dodania do koszyka per produkt na WooCommerce > Cartdock Analytics.'],
+            'pl' => ['title' => 'Analityka konwersji', 'desc' => 'Zliczaj wyświetlenia paska, kliknięcia przycisku i dodania do koszyka dla każdego produktu w WooCommerce > Cartdock Analytics.'],
         ],
         [
             'en' => ['title' => 'Extends free Cartdock', 'desc' => 'Requires the active free Cartdock plugin; delivered through Freemius with licensing and automatic updates.'],
