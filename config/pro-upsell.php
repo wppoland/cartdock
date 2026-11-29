@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Custom bar button colour, label, placement rules, campaign scheduling and conversion analytics ship today.',
-        'pl' => 'Własny kolor i etykieta przycisku, reguły widoczności, harmonogram kampanii i analityka konwersji są już dostępne.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Custom bar button colour and label', 'desc' => 'Override the sticky bar\'s button colour and, on simple products, its button text, on WooCommerce > Cartdock.'],
