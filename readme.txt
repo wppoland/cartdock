@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.19
+Stable tag: 1.1.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,7 +49,7 @@ To read the code, report a bug or suggest a change, the repository is at
 * Marked up as an ARIA region with a visible focus state and screen-reader label.
 * Honours prefers-reduced-motion and has a dark-mode style.
 * The bar is fixed to the viewport and starts hidden, so it does not cause layout shift.
-* Ships with a POT file for translation, and deleting the plugin removes the two options it stores.
+* Ships with a POT file for translation, and deleting the plugin removes the options it stores (the settings stay while Cartdock Pro is installed).
 * Declares HPOS and cart/checkout blocks compatibility.
 
 = Works with other Plogins plugins =
@@ -139,7 +139,7 @@ only a small `anchorConfig` object (the scroll threshold) that WordPress prints 
 
 All of Cartdock's data stays in your database: it stores two autoloaded-off options,
 `anchor_settings` (the enable toggle and scroll threshold) and `anchor_db_version`,
-and keeps no per-product data. Both options are removed when you delete the plugin.
+and keeps no per-product data. Deleting the plugin removes both options, except that `anchor_settings` stays while Cartdock Pro is on disk, because Pro keeps its own settings there; whichever plugin is deleted last removes it.
 Cartdock sends no email and makes no HTTP requests of its own.
 
 == Translations ==
@@ -153,6 +153,10 @@ Cartdock stores two options and an admin notice dismissal in your WordPress data
 Full details: [plogins.com/cartdock/privacy/](https://plogins.com/cartdock/privacy/)
 
 == Changelog ==
+
+= 1.1.20 =
+* Fixed: the readme said deleting the plugin always removes both options; the bar settings stay while Cartdock Pro is installed.
+
 
 = 1.1.19 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
