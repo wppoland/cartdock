@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Anchor - Sticky Add to Cart Bar for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartdock\n"
-"POT-Creation-Date: 2026-10-29T13:40:30+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:13+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -189,6 +189,12 @@ msgstr "Añadir al carrito"
 #: templates/sticky-bar.php:85
 msgid "Choose options"
 msgstr "Elegir opciones"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:321
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Próximamente"

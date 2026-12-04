@@ -146,6 +146,12 @@ Cartdock sends no email and makes no HTTP requests of its own.
 
 Cartdock is fully translatable and ships the `cartdock.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Cartdock stores two options and an admin notice dismissal in your WordPress database; it sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/cartdock/privacy/](https://plogins.com/cartdock/privacy/)
+
 == Changelog ==
 
 = 1.1.19 =
